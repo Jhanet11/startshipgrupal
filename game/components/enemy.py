@@ -45,4 +45,4 @@ class Enemy(pygame.sprite.Sprite):
         # Vida restante en verde
         pygame.draw.rect(screen, (0, 255, 0),
                          (self.rect.x, self.rect.y - 10, fill, bar_height))
-        # one
+        # for zero
